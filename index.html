@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EKK Paparan">
+  <title>EKK Paparan</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">E</span><span><strong>EKK PAPARAN</strong><small>Portal Informasi dan Paparan</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav id="mainNav">
+      <a class="active" href="#beranda">Beranda</a>
+      <a href="#paparan">Paparan</a>
+      <a href="#informasi">Informasi</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow">PORTAL DIGITAL</p>
+        <h1>Selamat Datang di<br><span>EKK Paparan</span></h1>
+        <p class="lead">Pusat informasi, dokumen, dan materi paparan dalam satu tempat.</p>
+        <a class="primary-button" href="#paparan">Lihat Paparan <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+        <div class="art-card"><div class="art-line"></div><div class="art-line short"></div><div class="art-chart"><i></i><i></i><i></i><i></i><i></i></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="paparan">
+      <div class="section-heading"><div><p class="eyebrow">KONTEN UTAMA</p><h2>Daftar Paparan</h2><p class="muted">Pilih materi yang ingin dibuka.</p></div></div>
+      <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari judul paparan..."></div>
+      <div class="cards" id="presentationCards">
+        <article class="content-card" data-search="paparan umum">
+          <div class="card-icon">▤</div><p class="card-tag">DOKUMEN</p><h3>Paparan Umum</h3><p>Tambahkan deskripsi singkat materi paparan di sini.</p><a href="#" class="card-link placeholder-link">Buka materi <span>→</span></a>
+        </article>
+        <article class="content-card" data-search="data dan informasi">
+          <div class="card-icon">▥</div><p class="card-tag">DATA</p><h3>Data dan Informasi</h3><p>Tambahkan ringkasan data atau informasi yang disajikan.</p><a href="#" class="card-link placeholder-link">Buka materi <span>→</span></a>
+        </article>
+        <article class="content-card" data-search="laporan kegiatan">
+          <div class="card-icon">▧</div><p class="card-tag">LAPORAN</p><h3>Laporan Kegiatan</h3><p>Tambahkan laporan kegiatan atau dokumentasi pendukung.</p><a href="#" class="card-link placeholder-link">Buka materi <span>→</span></a>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>Materi tidak ditemukan.</p>
+    </section>
+
+    <section class="info-strip" id="informasi"><div><p class="eyebrow">INFORMASI</p><h2>Semua materi dalam satu portal.</h2><p>Konten pada halaman ini dapat diperbarui melalui file HTML dan aset di repository GitHub.</p></div><div class="info-symbol">EKK</div></section>
+  </main>
+
+  <footer><span>© <span id="year"></span> EKK Paparan</span><span>Didukung oleh GitHub Pages</span></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
