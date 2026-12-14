@@ -1,22 +1,25 @@
-# EKK Paparan — GitHub Pages Starter
+# Portal Data Kecamatan Kulim
 
-Template awal website statis HTML, CSS, dan JavaScript.
+Website statis HTML, CSS, dan JavaScript untuk GitHub Pages.
 
-## Struktur
+## Struktur folder
 - `index.html` — halaman utama
-- `assets/css/style.css` — tampilan
-- `assets/js/app.js` — interaksi menu dan pencarian
+- `assets/css/style.css` — desain dan tata letak
+- `assets/js/data.js` — **tempat mengisi/mengubah seluruh data portal**
+- `assets/js/app.js` — fungsi tampilan dan interaksi
 
-## Menjalankan lokal
-Buka `index.html` di browser.
+## Cara memasang
+1. Ekstrak ZIP.
+2. Unggah `index.html`, `README.md`, dan folder `assets` ke root repository GitHub.
+3. Jika GitHub menanyakan penggantian file, pilih replace/overwrite untuk file yang sama.
+4. Commit changes.
+5. Pastikan Settings → Pages menggunakan branch `main` dan folder `/(root)`.
 
-## Menerbitkan ke GitHub Pages
-1. Buat repository publik bernama `ekk-paparan`.
-2. Unggah seluruh isi folder ini ke root repository (bukan folder pembungkusnya).
-3. Buka Settings → Pages.
-4. Pada Build and deployment, pilih Deploy from a branch.
-5. Pilih branch `main` dan folder `/(root)`, lalu Save.
-6. Tunggu proses deployment selesai. Alamat project site berbentuk `https://USERNAME.github.io/ekk-paparan/`.
+## Cara mengisi data
+Edit file `assets/js/data.js`. Contoh format kelurahan:
+`{ name: "Nama Kelurahan", area: "0,00 km²", rw: "0", rt: "0", note: "Keterangan" }`
 
-## Penting
-Template ini adalah kerangka awal, belum merupakan salinan identik dari website contoh. Tambahkan konten, dokumen, gambar, dan tautan asli sesuai kebutuhan. Jangan unggah data pribadi, kata sandi, token, atau dokumen rahasia ke repository/website publik.
+Contoh pejabat:
+`{ role: "CAMAT", name: "Nama Pejabat", note: "Camat Kecamatan Kulim" }`
+
+Data awal sengaja menggunakan label "Belum diisi" atau daftar kosong agar tidak menampilkan angka yang belum diverifikasi. Jangan memasukkan NIK, nomor KK, alamat rinci, atau data pribadi ke portal publik.
