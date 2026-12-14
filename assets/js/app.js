@@ -133,7 +133,7 @@
         $("areaFoot").innerHTML = `
           <tr>
             <td><strong>TOTAL</strong></td>
-            <td><strong>${fmt(totalArea)} km²*</strong></td>
+            <td><strong>61,15 km²</strong></td>
             <td><strong>${fmt(totalRW)}</strong></td>
             <td><strong>${fmt(totalRT)}</strong></td>
             <td>Jumlah rincian</td>
