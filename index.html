@@ -1,0 +1,541 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="Portal Informasi Kecamatan Kulim, Kota Pekanbaru. Menyajikan profil kecamatan, data wilayah, kelurahan, dan informasi kependudukan.">
+  <meta name="theme-color" content="#123d72">
+
+  <title>Kecamatan Kulim | Portal Informasi Resmi</title>
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- TOP STRIP -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span>PEMERINTAH KOTA PEKANBARU</span>
+      <span>PORTAL INFORMASI KECAMATAN KULIM</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a class="brand" href="#beranda" aria-label="Beranda Kecamatan Kulim">
+        <span class="brand-mark">K</span>
+
+        <span class="brand-copy">
+          <strong>KECAMATAN KULIM</strong>
+          <small>KOTA PEKANBARU · PROVINSI RIAU</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Buka navigasi"
+        aria-expanded="false"
+        aria-controls="mainNav">
+
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#beranda">Beranda</a>
+        <a class="nav-link" href="#profil">Profil</a>
+        <a class="nav-link" href="#wilayah">Wilayah</a>
+        <a class="nav-link" href="#penduduk">Penduduk</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ================================= -->
+    <!-- BERANDA -->
+    <!-- ================================= -->
+
+    <section class="hero" id="beranda">
+
+      <div class="hero-pattern"></div>
+
+      <div class="container hero-content">
+
+        <div class="hero-copy">
+
+          <div class="eyebrow light">
+            <span class="eyebrow-line"></span>
+            PORTAL INFORMASI WILAYAH
+          </div>
+
+          <h1>
+            Membangun Kulim,<br>
+            <em>Melayani Masyarakat.</em>
+          </h1>
+
+          <p class="hero-lead">
+            Pusat informasi profil pemerintahan, data wilayah,
+            kelurahan, dan kependudukan Kecamatan Kulim,
+            Kota Pekanbaru.
+          </p>
+
+          <div class="hero-buttons">
+
+            <a class="btn btn-accent" href="#profil">
+              Jelajahi Kecamatan <span>↗</span>
+            </a>
+
+            <a class="btn btn-outline-light" href="#wilayah">
+              Lihat Data Wilayah
+            </a>
+
+          </div>
+
+          <div class="hero-footnote">
+            <span class="status-dot"></span>
+            INFORMASI PUBLIK · TERBUKA · INFORMATIF
+          </div>
+
+        </div>
+
+
+        <!-- KARTU SEKILAS KECAMATAN -->
+
+        <div class="hero-aside">
+
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+
+          <div class="hero-info-card">
+
+            <div class="hero-card-top">
+              <span>SEKILAS KECAMATAN</span>
+              <span class="card-dot">●</span>
+            </div>
+
+            <div class="hero-kulim">
+              KULIM<span>.</span>
+            </div>
+
+            <p>Wilayah administrasi Kota Pekanbaru</p>
+
+            <div class="hero-mini-stats">
+
+              <div>
+                <b>05</b>
+                <small>Kelurahan</small>
+              </div>
+
+              <div>
+                <b>55</b>
+                <small>RW*</small>
+              </div>
+
+              <div>
+                <b>189</b>
+                <small>RT*</small>
+              </div>
+
+            </div>
+
+            <div class="hero-card-bottom">
+              <span>Provinsi Riau</span>
+              <strong>Indonesia</strong>
+            </div>
+
+          </div>
+
+          <div class="float-tag tag-one">
+            ⌖ Data Wilayah
+          </div>
+
+          <div class="float-tag tag-two">
+            ✦ Data Kependudukan
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="hero-bottom">
+        <div class="container">
+          <span>KECAMATAN KULIM · KOTA PEKANBARU</span>
+          <span>
+            *Berdasarkan rincian wilayah yang tersedia;
+            perlu pemutakhiran berkala.
+          </span>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- RINGKASAN KECAMATAN -->
+    <!-- ================================= -->
+
+    <section class="section summary-section">
+
+      <div class="container">
+
+        <div class="section-heading heading-row">
+
+          <div>
+            <span class="eyebrow">SEKILAS KULIM</span>
+
+            <h2>Gambaran Kecamatan</h2>
+
+            <p>
+              Ringkasan informasi dasar wilayah
+              Kecamatan Kulim.
+            </p>
+          </div>
+
+          <div class="update-label" id="updatedAt">
+            Pembaruan data: —
+          </div>
+
+        </div>
+
+        <!-- DATA STATISTIK DINAMIS -->
+        <div class="stats-grid" id="statsGrid"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- PROFIL KECAMATAN -->
+    <!-- ================================= -->
+
+    <section class="section section-soft" id="profil">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <span class="eyebrow">TENTANG KAMI</span>
+
+          <h2>Profil Kecamatan</h2>
+
+          <p>
+            Informasi umum, karakteristik,
+            dan wilayah administrasi.
+          </p>
+
+        </div>
+
+
+        <div class="profile-layout">
+
+          <!-- PROFIL UTAMA -->
+
+          <article class="profile-main">
+
+            <div class="profile-monogram">K</div>
+
+            <span class="eyebrow">
+              PEMERINTAH KOTA PEKANBARU
+            </span>
+
+            <h3>Kecamatan Kulim</h3>
+
+            <p id="profileDescription"></p>
+
+            <div class="profile-facts" id="profileDetails"></div>
+
+          </article>
+
+
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- DATA WILAYAH / KELURAHAN -->
+    <!-- ================================= -->
+
+    <section class="section" id="wilayah">
+
+      <div class="container">
+
+        <div class="section-heading heading-row">
+
+          <div>
+
+            <span class="eyebrow">
+              PEMBAGIAN ADMINISTRATIF
+            </span>
+
+            <h2>Kelurahan di Kecamatan Kulim</h2>
+
+            <p>
+              Rincian luas wilayah serta jumlah RW dan RT.
+            </p>
+
+          </div>
+
+          <span class="count-pill">
+            5 KELURAHAN
+          </span>
+
+        </div>
+
+
+        <!-- PENCARIAN KELURAHAN -->
+
+        <div class="table-toolbar">
+
+          <label class="search-field">
+
+            <span>⌕</span>
+
+            <input
+              id="areaSearch"
+              type="search"
+              placeholder="Cari kelurahan..."
+              aria-label="Cari kelurahan">
+
+          </label>
+
+          <span id="areaCount" class="muted small"></span>
+
+        </div>
+
+
+        <!-- TABEL KELURAHAN -->
+
+        <div class="table-shell">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>Kelurahan</th>
+                <th>Luas Wilayah</th>
+                <th>RW</th>
+                <th>RT</th>
+                <th>Keterangan</th>
+              </tr>
+            </thead>
+
+            <tbody id="areaTable"></tbody>
+
+            <tfoot id="areaFoot"></tfoot>
+
+          </table>
+
+        </div>
+
+
+        <!-- CATATAN DATA -->
+
+        <div class="notice">
+
+          <strong>Catatan verifikasi luas wilayah:</strong>
+
+          Jumlah luas dari rincian kelurahan adalah
+          59,90 km². Angka total 60,15 km² pernah
+          tercantum pada data monografi.
+
+          Selisih 0,25 km² perlu dikonfirmasi dengan
+          dokumen resmi terbaru sebelum dipublikasikan
+          sebagai angka final.
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- INFORMASI PENDUDUK -->
+    <!-- ================================= -->
+
+    <section class="section section-soft" id="penduduk">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <span class="eyebrow">
+            DATA KEPENDUDUKAN
+          </span>
+
+          <h2>Informasi Penduduk</h2>
+
+          <p>
+            Ringkasan data agregat kependudukan
+            Kecamatan Kulim.
+          </p>
+
+        </div>
+
+
+        <div class="population-layout">
+
+          <!-- KARTU JUMLAH PENDUDUK -->
+
+          <article class="population-card">
+
+            <div class="card-heading">
+
+              <div>
+                <h3>Jumlah Penduduk</h3>
+
+                <p>
+                  Data agregat berdasarkan sumber resmi.
+                </p>
+              </div>
+
+              <span class="tag-soft">
+                DATA AGREGAT
+              </span>
+
+            </div>
+
+
+            <div class="population-total" id="populationTotal">
+              Belum diisi
+            </div>
+
+
+            <!-- GRAFIK JENIS KELAMIN -->
+
+            <div class="gender-track" id="genderBars"></div>
+
+
+            <div class="gender-legend">
+
+              <span>
+                <i class="male-dot"></i>
+                Laki-laki
+                <b id="maleValue">—</b>
+              </span>
+
+              <span>
+                <i class="female-dot"></i>
+                Perempuan
+                <b id="femaleValue">—</b>
+              </span>
+
+            </div>
+
+
+            <small class="muted" id="populationSource"></small>
+
+          </article>
+
+
+          <!-- INFORMASI PERLINDUNGAN DATA -->
+
+          <aside class="privacy-card">
+
+            <span class="privacy-icon">ⓘ</span>
+
+            <h3>Pengelolaan Data Penduduk</h3>
+
+            <p>
+              Angka jumlah penduduk akan ditampilkan setelah
+              data agregat resmi dimasukkan dan diverifikasi.
+
+              Portal publik tidak menampilkan NIK,
+              nomor Kartu Keluarga, atau data pribadi warga.
+            </p>
+
+          </aside>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ================================= -->
+  <!-- FOOTER -->
+  <!-- ================================= -->
+
+  <footer class="site-footer">
+
+    <div class="container footer-main">
+
+      <div class="footer-brand">
+
+        <span class="brand-mark">K</span>
+
+        <div>
+          <strong>KECAMATAN KULIM</strong>
+          <small>PEMERINTAH KOTA PEKANBARU</small>
+        </div>
+
+      </div>
+
+
+      <p>
+        Portal Informasi Kecamatan Kulim,
+        Kota Pekanbaru, Provinsi Riau.
+      </p>
+
+
+      <div class="footer-links">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#wilayah">Wilayah</a>
+        <a href="#penduduk">Penduduk</a>
+      </div>
+
+    </div>
+
+
+    <div class="container footer-bottom">
+
+      <span>
+        © <span id="year"></span>
+        Kecamatan Kulim. Informasi publik.
+      </span>
+
+      <span>
+        Dikelola untuk penyebarluasan informasi wilayah.
+      </span>
+
+    </div>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT DATA -->
+  <script src="assets/js/data.js"></script>
+
+  <!-- JAVASCRIPT APLIKASI -->
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>
