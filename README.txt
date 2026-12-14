@@ -40,6 +40,5 @@ BATASAN DAN KEAMANAN DATA
 - Angka penduduk dan komposisi laki-laki/perempuan belum diisi karena belum ada angka resmi terverifikasi.
 - Nama pejabat, alamat kantor, nomor telepon, email, batas geografis, serta rincian persyaratan layanan perlu dilengkapi dari dokumen resmi.
 - MTQ ke-VI dicatat pada tanggal 14–15 November 2026 sesuai tanggal terakhir yang pernah diberikan. Karena tanggal tersebut telah berlalu, tampilkan sebagai catatan kegiatan/arsip, bukan agenda mendatang.
-- Rencana IBCA MMA 2027 diberi label rencana dan bukan pengumuman resmi.
 - Jangan masukkan NIK, nomor KK, password, data keluarga, atau informasi pribadi ASN/warga ke website publik.
 - Periksa kembali seluruh data sebelum publikasi resmi.
