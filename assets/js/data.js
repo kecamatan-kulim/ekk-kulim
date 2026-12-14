@@ -15,7 +15,7 @@ window.KULIM_DATA = {
     },
     {
       label: "Luas Wilayah",
-      value: "60,15 km²*",
+      value: "60,15 km²",
       note: "Luas wilayah Kecamatan Kulim",
       color: "#d66b91"
     },
